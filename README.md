@@ -171,7 +171,7 @@ function erase() {
 
 ## OUTPUT
 
-
+![alt text](<Screenshot 2026-12-05 090855.png>)
 
 ## RESULT
 Thus the program for creating Smiley using HTML5 Canvas graphics is successfully executed.
